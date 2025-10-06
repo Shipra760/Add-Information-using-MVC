@@ -1,0 +1,11 @@
+.background{
+    background: linear-gradient(to right,gray,rgb(173, 68, 68));
+}
+.mid-section{
+    height: 410px;
+    /* background-color: gray; */
+    overflow: auto;
+}
+.mid-section::-webkit-scrollbar{
+    display: none;
+}
